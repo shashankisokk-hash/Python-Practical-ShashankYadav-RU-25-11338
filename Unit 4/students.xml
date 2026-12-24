@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='utf-8'?>
+<students>
+  <student>
+    <ID>6</ID>
+    <Name>Student 6</Name>
+    <Branch>AIML</Branch>
+    <Score>60</Score>
+    <Status>Pass</Status>
+  </student>
+  <student>
+    <ID>7</ID>
+    <Name>Student 7</Name>
+    <Branch>CSE</Branch>
+    <Score>65</Score>
+    <Status>Pass</Status>
+  </student>
+  <student>
+    <ID>8</ID>
+    <Name>Student 8</Name>
+    <Branch>AIML</Branch>
+    <Score>70</Score>
+    <Status>Pass</Status>
+  </student>
+  <student>
+    <ID>9</ID>
+    <Name>Student 9</Name>
+    <Branch>CSE</Branch>
+    <Score>75</Score>
+    <Status>Pass</Status>
+  </student>
+  <student>
+    <ID>10</ID>
+    <Name>Student 10</Name>
+    <Branch>AIML</Branch>
+    <Score>80</Score>
+    <Status>Pass</Status>
+  </student>
+  <student>
+    <ID>11</ID>
+    <Name>Student 11</Name>
+    <Branch>CSE</Branch>
+    <Score>85</Score>
+    <Status>Pass</Status>
+  </student>
+  <student>
+    <ID>12</ID>
+    <Name>Student 12</Name>
+    <Branch>AIML</Branch>
+    <Score>90</Score>
+    <Status>Pass</Status>
+  </student>
+</students>
